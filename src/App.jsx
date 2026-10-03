@@ -1,31 +1,16 @@
-import { BrowserRouter } from "react-router-dom";
 import { Suspense } from "react";
+import { Outlet } from "react-router-dom";
 
 import StickyNavbar from "./components/navbar/StickyNavbar";
 import Footer from "./components/footer/Footer";
 import FloatingActions from "./components/common/FloatingActions";
 import ScrollRestoration from "./components/layout/ScrollRestoration";
 
-import AppRoutes from "./routes/AppRoutes";
-
-function App() {
+export default function App() {
   return (
-    <BrowserRouter
-      future={{
-        v7_startTransition: true,
-        v7_relativeSplatPath: true,
-      }}
-    >
-
-      {/* SCROLL RESTORE */}
-
+    <>
       <ScrollRestoration />
-
-      {/* NAVBAR */}
-
       <StickyNavbar />
-
-      {/* PAGE CONTENT */}
 
       <main className="pt-[56px] sm:pt-[64px]">
         <Suspense
@@ -35,19 +20,12 @@ function App() {
             </div>
           }
         >
-          <AppRoutes />
+          <Outlet />
         </Suspense>
       </main>
 
-      {/* FLOATING BUTTONS */}
-
       <FloatingActions />
-
-      {/* FOOTER */}
-
-     <Footer />
-    </BrowserRouter>
+      <Footer />
+    </>
   );
 }
-
-export default App;

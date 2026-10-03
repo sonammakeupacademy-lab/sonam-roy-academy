@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet-async";
+import { Head } from "vite-react-ssg";
 import CloudinaryImage from "../components/common/CloudinaryImage";
 
 const allGalleryImages = [
@@ -145,7 +145,7 @@ function GalleryPage() {
 
   return (
     <>
-      <Helmet>
+      <Head>
 
         <title>
           Gallery | Sonam Roy Makeup Academy Gaya
@@ -221,7 +221,7 @@ function GalleryPage() {
           {JSON.stringify(gallerySchema)}
         </script>
 
-      </Helmet>
+      </Head>
 
       <section className="bg-gradient-to-b from-[#fffdf9] via-white to-[#fffaf3] px-4 py-10 sm:px-6 md:py-16">
 

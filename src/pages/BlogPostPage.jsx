@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
+import { Head } from "vite-react-ssg";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
@@ -240,7 +240,7 @@ export default function BlogPostPage() {
   if (status === "missing" || status === "error") {
     return (
       <div className="mx-auto max-w-3xl px-4 pb-20 pt-24 sm:px-6">
-        <Helmet>
+        <Head>
           <title>
             {status === "missing"
               ? `Post not found | ${businessName}`
@@ -251,7 +251,7 @@ export default function BlogPostPage() {
             name="robots"
             content="noindex,nofollow"
           />
-        </Helmet>
+        </Head>
 
         <h1 className="text-2xl font-bold text-[#2f2a24]">
           {status === "missing"
@@ -370,7 +370,7 @@ export default function BlogPostPage() {
         type="article"
       />
 
-      <Helmet>
+      <Head>
         <script type="application/ld+json">
           {JSON.stringify(articleSchema)}
         </script>
@@ -378,7 +378,7 @@ export default function BlogPostPage() {
         <script type="application/ld+json">
           {JSON.stringify(breadcrumbSchema)}
         </script>
-      </Helmet>
+      </Head>
 
       {/* =================================================
           ARTICLE

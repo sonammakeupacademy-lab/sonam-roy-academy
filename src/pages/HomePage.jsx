@@ -37,7 +37,7 @@ function HomePage() {
 
       <SEO
         title="Best Makeup Academy in Gaya | Sonam Roy Makeup Academy"
-        description="Join Sonam Roy Makeup Academy, the best makeup academy in Gaya. Learn professional makeup, beautician, hairstyling, nail extension, mehndi and salon management with certification and practical training."
+        description="Join Sonam Roy Makeup Academy in Gaya for bridal makeup, hairstyling, nail art and beautician courses with practical training and certification."
         keywords="makeup academy in gaya, best makeup academy in gaya, beautician course in gaya, bridal makeup course in gaya, nail extension course in gaya, hairstyling course in gaya, beauty parlour course in gaya, mehndi course in gaya"
         canonical="https://www.sonamroyacademy.com/"
         image="https://res.cloudinary.com/dascytq6n/image/upload/f_auto,q_auto/v1779368607/logoo_mwvcaf.webp"
@@ -47,7 +47,7 @@ function HomePage() {
           MAIN PAGE
       ========================= */}
 
-      <main className="relative overflow-hidden bg-[#fffdf9] text-[#111827]">
+      <div className="relative overflow-hidden bg-[#fffdf9] text-[#111827]">
 
       <Hero />
 
@@ -91,7 +91,7 @@ function HomePage() {
   <CallToAction />
 </Suspense>
 
-    </main>
+    </div>
     </>
   );
 }

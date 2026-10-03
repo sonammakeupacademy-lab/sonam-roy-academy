@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet-async";
+import { Head } from "vite-react-ssg";
 import {
   businessName,
   businessEmail,
@@ -255,7 +255,7 @@ function SEO({
 };
 
   return (
-    <Helmet prioritizeSeoTags>
+    <Head>
 
       {/* Primary SEO */}
 
@@ -419,7 +419,7 @@ function SEO({
         {JSON.stringify(websiteSchema)}
       </script>
 
-    </Helmet>
+    </Head>
   );
 }
 

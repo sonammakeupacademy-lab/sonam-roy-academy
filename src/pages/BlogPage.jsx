@@ -247,7 +247,7 @@ export default function BlogPage() {
         </div>
       </section>
 
-      <main className="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
+      <div className="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
 
         {/* =================================================
             BLOG TAG FILTER
@@ -503,7 +503,7 @@ export default function BlogPage() {
             </Link>
           </div>
         </section>
-      </main>
+      </div>
     </div>
   );
 }

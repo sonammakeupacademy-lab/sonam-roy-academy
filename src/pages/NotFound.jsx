@@ -1,12 +1,12 @@
 import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
+import { Head } from "vite-react-ssg";
 
 function NotFound() {
   return (
     <>
       {/* SEO */}
 
-      <Helmet>
+      <Head>
         <title>
           404 Page Not Found | Sonam Roy Makeup Academy
         </title>
@@ -74,9 +74,9 @@ function NotFound() {
           name="twitter:image"
           content="https://res.cloudinary.com/dascytq6n/image/upload/v1779368607/logoo_mwvcaf.webp"
         />
-      </Helmet>
+      </Head>
 
-      <main className="relative min-h-screen overflow-hidden bg-gradient-to-b from-[#fffdf9] via-white to-[#fff8ef] px-5 py-20 text-[#111827] sm:px-6">
+      <div className="relative min-h-screen overflow-hidden bg-gradient-to-b from-[#fffdf9] via-white to-[#fff8ef] px-5 py-20 text-[#111827] sm:px-6">
 
         {/* Background Blur */}
 
@@ -189,7 +189,7 @@ function NotFound() {
 
         </div>
 
-      </main>
+      </div>
     </>
   );
 }

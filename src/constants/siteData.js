@@ -31,7 +31,7 @@ export const siteUrl = "https://www.sonamroyacademy.com";
 export const siteTitle =
   "Sonam Roy Makeup Academy | Best Makeup Academy & Beauty Training Institute in Gaya";
 export const siteDescription =
-  "Join Sonam Roy Makeup Academy, the best makeup academy in Gaya, Bihar. Learn professional makeup, bridal makeup, beautician, hairstyling, nail extension, HD makeup and airbrush makeup with practical training and certification.";
+  "Join Sonam Roy Makeup Academy in Gaya for bridal makeup, hairstyling, nail art and beautician courses with practical training and certification.";
 export const siteKeywords =
 "best makeup academy in gaya, makeup course in gaya, beautician course in gaya, nail extension course in gaya, hairstyling course in gaya, bridal makeup course in gaya, professional makeup artist course in gaya, HD makeup course in gaya, airbrush makeup course in gaya, beauty parlour course in gaya, beauty academy in Bihar";
 export const siteImage =

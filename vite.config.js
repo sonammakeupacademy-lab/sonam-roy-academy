@@ -40,6 +40,11 @@ export default defineConfig({
       }),
   ].filter(Boolean),
 
+  ssgOptions: {
+    entry: "src/main.jsx",
+    dirStyle: "nested",
+  },
+
   server: {
     host: "0.0.0.0",
     port: 5174,
