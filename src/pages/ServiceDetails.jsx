@@ -144,6 +144,25 @@ const toMeta = (text = "") =>
 const PRICE_FORM_URL =
   "https://script.google.com/macros/s/AKfycbxPw_iJzym90I_wsqjXoT6fn4HPtbdsvi0ExcniadhyoYyRiPTOBLcoyeBgRRtMkmyq/exec";
 
+const META_DESCRIPTIONS = {
+  "engagement-makeup-in-gaya":
+    "Professional engagement makeup in Gaya with flawless HD finish, soft glam looks and long-lasting beauty by Sonam Roy Makeup Academy.",
+  "haldi-mehandi-makeup-in-gaya":
+    "Haldi and mehandi makeup in Gaya with a glowing skin finish, floral styling and waterproof makeup by Sonam Roy Makeup Academy.",
+  "party-makeup-in-gaya":
+    "Professional party makeup in Gaya for weddings, cocktail parties, sangeet and special events with HD finish by Sonam Roy Makeup Academy.",
+  "reception-makeup-in-gaya":
+    "Luxury reception makeup in Gaya with flawless HD finish, elegant glam looks and long-lasting wear by Sonam Roy Makeup Academy.",
+  "photoshoot-makeup-in-gaya":
+    "Camera-ready photoshoot and pre-wedding makeup in Gaya with HD finish and flawless glam looks by Sonam Roy Makeup Academy.",
+  "standard-pre-bridal-in-gaya":
+    "Affordable pre bridal package in Gaya with O3+ facial, waxing, hair spa and complete bridal grooming at Sonam Roy Makeup Academy.",
+  "premium-pre-bridal-in-gaya":
+    "Premium pre bridal package in Gaya with diamond facial, waxing, manicure, pedicure and complete beauty care at Sonam Roy Makeup Academy.",
+  "ultra-premium-pre-bridal-in-gaya":
+    "Luxury ultra premium pre bridal package in Gaya with diamond facial, full body polishing, manicure, pedicure and hair spa at Sonam Roy Makeup Academy.",
+};
+
 function ServiceDetails() {
   const { slug } = useParams();
 
@@ -214,7 +233,9 @@ function ServiceDetails() {
   const firstImage = servicesData?.[0]?.image || FALLBACK_IMAGE;
 
   const fullTitle = `${pageTitle} | ${BUSINESS_NAME}`;
-  const metaDescription = toMeta(servicePage.metaDescription || shortDescription);
+  const metaDescription = toMeta(
+  META_DESCRIPTIONS[slug] || servicePage.metaDescription || shortDescription
+);
   const canonicalUrl = `${SITE_URL}/services/${slug}`;
 
   /* =========================

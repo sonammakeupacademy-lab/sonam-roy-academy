@@ -8,7 +8,7 @@ export const partyServices = [
 
     imageAlt: "Professional Party Makeup in Gaya by Sonam Roy Makeup Academy",
 
-    price: "₹4,000",
+    price: "₹5,000",
 
     description:
       "Professional Party Makeup in Gaya for weddings, events & celebrations with flawless glam finish and elegant styling.",
@@ -32,7 +32,7 @@ export const partyServices = [
 
     imageAlt: "HD Party Makeup in Gaya with flawless camera-ready finish by Sonam Roy Makeup Academy",
 
-    price: "₹6,000",
+    price: "₹7,000",
 
     description:
       "Luxury HD Party Makeup in Gaya with flawless long-lasting finish for parties, weddings & special events.",

@@ -11,7 +11,7 @@ const services = [
       "https://res.cloudinary.com/dascytq6n/image/upload/v1779371533/best_bridal_makeup_in_gaya_fphhv1.webp",
     imageAlt:
       "Professional Bridal Makeup Services in Gaya at Sonam Roy Makeup Academy",
-    price: "Starting from ₹15,000",
+    price: "Starting from ₹18,000",
     description:
       "Luxury HD and Airbrush bridal makeup services for weddings with flawless finishing and elegant styling.",
 },
@@ -23,7 +23,7 @@ const services = [
       "https://res.cloudinary.com/dascytq6n/image/upload/v1779371959/best_makeup_artist_in_gaya_d3le9p.webp",
     imageAlt:
       "Professional Engagement Makeup Services in Gaya",
-    price: "Starting from ₹8,000",
+    price: "Starting from ₹10,000",
     description:
       "Professional engagement makeup with soft glam looks, HD finish and long-lasting beauty.",
 },
@@ -46,7 +46,7 @@ const services = [
       "https://res.cloudinary.com/dascytq6n/image/upload/v1780211707/party_makeup_in_gaya_bw595q.webp",
     imageAlt:
       "Professional Party Makeup Services in Gaya",
-    price: "Starting from ₹4,000",
+    price: "Starting from ₹5,000",
     description:
     "Trendy party makeup looks for weddings, receptions and special occasions with professional finishing.",
 },
@@ -70,7 +70,7 @@ const services = [
       "https://res.cloudinary.com/dascytq6n/image/upload/v1780211708/Reception_Makeup_in_gaya_lluxjv.webp",
     imageAlt:
       "Professional Reception Makeup Services in Gaya",
-    price: "Starting from ₹6,000",
+    price: "Starting from ₹10,000",
     description:
     "Elegant reception makeup with premium products, flawless finish and long-lasting wear.",
 },

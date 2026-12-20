@@ -9,7 +9,7 @@ export const receptionServices = [
     imageAlt:
       "Professional Reception Makeup in Gaya by Sonam Roy Makeup Academy",
 
-    price: "₹6,000",
+    price: "₹10,000",
 
     description:
       "Reception Makeup in Gaya with flawless glam look, waterproof base & elegant long-lasting beauty for your special evening.",
@@ -34,7 +34,7 @@ export const receptionServices = [
     imageAlt:
       "HD Reception Makeup in Gaya with flawless finish by Sonam Roy Makeup Academy",
 
-    price: "₹8,000",
+    price: "₹12,000",
 
     description:
       "HD Reception Makeup in Gaya with flawless skin finish, elegant glam look & long-lasting beauty for your reception.",
@@ -59,7 +59,7 @@ export const receptionServices = [
     imageAlt:
       "Ultra HD Reception Makeup in Gaya with luxury bridal finish by Sonam Roy Makeup Academy",
 
-    price: "₹10,000",
+    price: "₹15,000",
 
     description:
       "Ultra HD Reception Makeup in Gaya with flawless luxury glam look & long-lasting waterproof finish for your special day.",
@@ -84,7 +84,7 @@ export const receptionServices = [
     imageAlt:
       "Airbrush Reception Makeup in Gaya with waterproof finish by Sonam Roy Makeup Academy",
 
-    price: "₹10,000",
+    price: "₹20,000",
 
     description:
       "Airbrush Reception Makeup in Gaya with lightweight waterproof base & flawless long-lasting glam look.",
@@ -109,7 +109,7 @@ export const receptionServices = [
     imageAlt:
       "Ultra HD Airbrush Reception Makeup in Gaya by Sonam Roy Makeup Academy",
 
-    price: "₹12,000",
+    price: "₹25,000",
 
     description:
       "Ultra HD Airbrush Reception Makeup in Gaya with flawless waterproof finish & luxury long-lasting glam look.",

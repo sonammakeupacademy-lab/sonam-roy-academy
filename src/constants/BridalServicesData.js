@@ -9,7 +9,7 @@ export const bridalServices = [
     imageAlt:
       "Professional Bridal Makeup in Gaya by Sonam Roy Makeup Academy",
 
-    price: "₹15,000",
+    price: "₹18,000",
 
     description:
       "Bridal Makeup in Gaya with flawless glam look, waterproof base & long-lasting beauty for your wedding day.",
@@ -33,7 +33,7 @@ export const bridalServices = [
     imageAlt:
       "HD Bridal Makeup in Gaya by Sonam Roy Makeup Academy",
 
-    price: "₹18,000",
+    price: "₹20,000",
 
     description:
       "HD Bridal Makeup in Gaya with flawless skin finish, waterproof base & long-lasting bridal glam look with HD camera ready finish.",
@@ -57,7 +57,7 @@ export const bridalServices = [
     imageAlt:
      "Ultra HD Bridal Makeup in Gaya by Sonam Roy Makeup Academy",
 
-    price: "₹20,000",
+    price: "₹25,000",
 
     description:
       "Ultra HD Bridal Makeup in Gaya with flawless skin finish, luxury bridal glam look & long-lasting waterproof makeup for weddings.",
@@ -82,7 +82,7 @@ export const bridalServices = [
     imageAlt:
       "Airbrush Bridal Makeup in Gaya by Sonam Roy Makeup Academy",
 
-    price: "₹25,000",
+    price: "₹30,000",
 
     description:
       "Airbrush Bridal Makeup in Gaya with lightweight waterproof finish & flawless long-lasting bridal glam look.",
@@ -107,7 +107,7 @@ export const bridalServices = [
     imageAlt:
      "Ultra HD Airbrush Bridal Makeup in Gaya by Sonam Roy Makeup Academy",
 
-    price: "₹30,000",
+    price: "₹40,000",
 
     description:
       "Ultra HD Airbrush Bridal Makeup in Gaya with flawless waterproof finish & luxury long-lasting bridal glam.",
